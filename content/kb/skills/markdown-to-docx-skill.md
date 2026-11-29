@@ -4,8 +4,11 @@ date: 2026-11-23
 draft: false
 aliases: ["/kb/markdown-to-docx-with-python/", "/kb/skills/markdown-to-docx-with-python/"]
 tags: ["skills", "doc-conversion", "python", "tooling"]
+related_post: "https://blog.shoujun.dev/2026/11/markdown-to-word-without-template-tax.html"
 description: "Convert markdown runbooks, notes and docs to native Word .docx using python-docx via the skill-md-docx-converter agent skill — headings, tables, task lists, code fences, mermaid diagrams and optional corporate templates."
 ---
+
+> Blog post: [Markdown to Word without the template tax](https://blog.shoujun.dev/2026/11/markdown-to-word-without-template-tax.html)
 
 ## Problem
 
