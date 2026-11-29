@@ -44,6 +44,9 @@ jobs:
           HUGO_ENVIRONMENT: production
         run: hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
 
+      - name: Index with Pagefind
+        run: npx -y pagefind@1 --site public
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
